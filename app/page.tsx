@@ -42,6 +42,32 @@ const lots: Lot[] = [
     tone: "best",
   },
   {
+    number: "217",
+    id: "96977",
+    title: "Quadro abstrato horizontal",
+    description: "Arte abstrata em preto e branco, aproximadamente 73 × 103 cm, sem autoria informada.",
+    current: "R$ 120",
+    ceiling: "R$ 180",
+    total: "R$ 189",
+    closes: "11:10",
+    image: "https://www.lancetotal.com.br/sishp/leilao/1147/fotos/96977_01.jpg",
+    verdict: "Bom até R$ 180",
+    tone: "good",
+  },
+  {
+    number: "255",
+    id: "97014",
+    title: "Quadro abstrato vertical",
+    description: "Arte abstrata em preto e branco, aproximadamente 73 × 103 cm, sem autoria informada.",
+    current: "R$ 100",
+    ceiling: "R$ 180",
+    total: "R$ 189",
+    closes: "11:23",
+    image: "https://www.lancetotal.com.br/sishp/leilao/1147/fotos/97014_01.jpg",
+    verdict: "Boa peça decorativa",
+    tone: "good",
+  },
+  {
     number: "112",
     id: "96880",
     title: "Duas cadeiras com palhinha",
@@ -168,7 +194,7 @@ export default function Home() {
           <div className="eyebrow">Leilão Lance Total · 28/07/2026</div>
           <h1>Guia rápido para dar os lances sem pagar demais</h1>
           <p className="hero-copy">
-            Comparativo dos 11 lotes selecionados, já com teto de lance e custo estimado após a comissão.
+            Comparativo dos 13 lotes selecionados, já com teto de lance e custo estimado após a comissão.
           </p>
           <div className="hero-actions">
             <ShareButton />

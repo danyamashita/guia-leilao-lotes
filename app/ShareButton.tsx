@@ -8,7 +8,7 @@ export function ShareButton() {
   async function share() {
     const shareData = {
       title: "Guia rápido do leilão",
-      text: "Comparativo dos lotes com preços e limites recomendados.",
+      text: "Comparativo de 13 lotes com preços e limites recomendados.",
       url: window.location.href,
     };
 

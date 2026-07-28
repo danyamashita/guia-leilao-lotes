@@ -19,22 +19,16 @@ export async function generateMetadata(): Promise<Metadata> {
   const protocol = requestHeaders.get("x-forwarded-proto") ?? "https";
   const origin = host ? `${protocol}://${host}` : "http://localhost:3000";
   const title = "Guia rápido do leilão | Lotes e limites";
-  const description = "Comparativo de 11 lotes com preços, tetos recomendados e links diretos para os lances.";
+  const description = "Comparativo de 13 lotes com preços, tetos recomendados e links diretos para os lances.";
 
   return {
     title,
     description,
-    openGraph: {
-      title,
-      description,
-      type: "website",
-      images: [{ url: `${origin}/og.png`, width: 1200, height: 630, alt: "Guia rápido do leilão" }],
-    },
+    openGraph: { title, description, type: "website", url: origin },
     twitter: {
       card: "summary_large_image",
       title,
       description,
-      images: [`${origin}/og.png`],
     },
   };
 }
