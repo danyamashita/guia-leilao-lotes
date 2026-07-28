@@ -224,6 +224,21 @@ export default function Home() {
         </div>
       </section>
 
+      <section className="budget-bar" aria-label="Totais dos lances">
+        <div>
+          <span>Soma dos lances atuais</span>
+          <strong>R$ 1.070,00</strong>
+        </div>
+        <div className="budget-highlight">
+          <span>Soma dos tetos de lance</span>
+          <strong>R$ 1.850,00</strong>
+        </div>
+        <div>
+          <span>Máximo com comissão de 5%</span>
+          <strong>R$ 1.942,50</strong>
+        </div>
+      </section>
+
       <section className="content" id="lotes">
         <div className="section-heading">
           <div>

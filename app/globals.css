@@ -100,6 +100,24 @@ h1 {
 .summary strong { font-size: 20px; }
 .summary small { color: var(--muted); font-size: 14px; }
 
+.budget-bar {
+  width: min(1060px, calc(100% - 32px));
+  margin: 16px auto 0;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+.budget-bar > div {
+  padding: 17px 20px;
+  border: 1px solid var(--line);
+  border-radius: 15px;
+  background: rgba(255, 253, 248, .72);
+}
+.budget-bar span { display: block; color: var(--muted); font-size: 12px; }
+.budget-bar strong { display: block; margin-top: 4px; font-size: 22px; letter-spacing: -.025em; }
+.budget-bar .budget-highlight { background: var(--forest); border-color: var(--forest); color: #fff; }
+.budget-bar .budget-highlight span { color: rgba(255,255,255,.7); }
+
 .content { width: min(1180px, calc(100% - 32px)); margin: 72px auto 0; }
 .section-heading { display: flex; align-items: end; justify-content: space-between; gap: 32px; margin-bottom: 24px; }
 h2 { margin: 6px 0 0; font-size: clamp(29px, 4vw, 42px); line-height: 1.08; letter-spacing: -.035em; }
@@ -189,6 +207,7 @@ footer { padding: 48px 24px; text-align: center; color: var(--muted); font-size:
   .summary { grid-template-columns: 1fr; margin-top: -24px; }
   .summary > div { padding: 17px 20px; }
   .summary > div + div { border-left: 0; border-top: 1px solid var(--line); }
+  .budget-bar { grid-template-columns: 1fr; }
   .content { margin-top: 54px; }
   .section-heading { align-items: start; flex-direction: column; gap: 12px; }
   .section-heading p { text-align: left; }
